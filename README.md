@@ -1,80 +1,51 @@
-
 # Balaji | Personal Portfolio
 
-Welcome to my personal portfolio repository.
-
-This website introduces my academic background, technical skills, development interests and projects.
+A personal portfolio website showcasing my background, technical skills, education, and development journey in Computer Science and Artificial Intelligence.
 
 ## About Me
 
-I am Balaji, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at St Mary Group of Institution, Hyderabad.
+I'm Balaji, a second-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at St Mary Group of Institution, Hyderabad.
 
-I am interested in programming, software development and exploring emerging technologies.
-
-My goal is to become an all-rounder programmer by continuously improving my technical and problem-solving skills.
-
-## Education
-
-- Institution: St Mary Group of Institution, Hyderabad
-- Course: Computer Science Engineering
-- Specialization: Artificial Intelligence and Machine Learning
-- Current Year: Second Year
-- Expected Graduation: 2029
+My goal is to develop strong programming skills and become an all-round developer.
 
 ## Technical Skills
 
-### Advanced
-- Python
-- HTML5
-- CSS3
-- JavaScript
+- **Advanced:** Python, HTML5, CSS3, JavaScript
+- **Intermediate:** C, Java
 
-### Intermediate
-- C
-- Java
+## Education
+
+- **Course:** B.Tech – CSE (Artificial Intelligence and Machine Learning)
+- **Institution:** St Mary Group of Institution, Hyderabad
+- **Current Year:** Second Year
+- **Expected Graduation:** 2029
+
+## Repository Structure
+
+```text
+MY-Portfolio/
+├── index.html
+├── Portfolio.css
+├── portfolio.js
+├── fullportfoliocode.html
+└── README.md
+```
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Git
-- GitHub
 
-## Portfolio Sections
+## Live Website
 
-- Home
-- About Me
-- Technical Skills
-- Projects
-- Education
-- Contact
-
-## Repository Structure
-
-```text
-Portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-│
-└── assets/
-```
-
-## Run Locally
-
-1. Clone this repository.
-2. Open the Portfolio folder.
-3. Open `index.html` in your browser.
+[View My Portfolio](https://pyrozblx-cell.github.io/MY-Portfolio/)
 
 ## Contact
 
-Email: pyrozblx@gmail.com
-
-GitHub: https://github.com/pyrozblx-cell
+- **Email:** pyrozblx@gmail.com
+- **GitHub:** https://github.com/pyrozblx-cell
 
 ---
 
-Developed by Balaji.
+*Thanks for visiting my portfolio repository!*
